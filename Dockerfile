@@ -1,4 +1,4 @@
-FROM martizih/kaniko:v1.28.4-alpine@sha256:eeea1e5c64411dfc187f8b9b5d90677316fe8a33d99e61f02ccef97feaa70dcc
+FROM martizih/kaniko:v1.29.3-alpine@sha256:994684e2c56bf0e5b46d5291720929dbb7c796384346c9cee3ab20e0da7340b9
 
 
 LABEL maintainer=poms@mmprogrami.nl
